@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.local.json
+.hook_state*.json
+.DS_Store
+Thumbs.db

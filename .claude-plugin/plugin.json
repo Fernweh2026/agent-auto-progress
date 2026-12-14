@@ -1,0 +1,12 @@
+{
+  "name": "progress",
+  "version": "1.0.0",
+  "description": "Cross-agent progress & worklog automation with milestone step/compaction hooks and dual-track task/WORKLOG.md logging.",
+  "author": {
+    "name": "Fernweh2026",
+    "url": "https://github.com/Fernweh2026"
+  },
+  "repository": "https://github.com/Fernweh2026/agent-auto-progress",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}

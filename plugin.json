@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "progress",
+  "displayName": "Auto Progress · 自动工作日志",
+  "version": "1.0.0",
+  "description": "Cross-agent progress & worklog automation: milestone step/compaction hooks for Antigravity & Claude Code, plus portable /progress skill with dual-track task & WORKLOG.md fallback.",
+  "author": {
+    "name": "Fernweh2026",
+    "url": "https://github.com/Fernweh2026"
+  },
+  "repository": "https://github.com/Fernweh2026/agent-auto-progress",
+  "homepage": "https://github.com/Fernweh2026/agent-auto-progress",
+  "suggestedPrompts": [
+    "/progress 查看当前剩余待办与进度统计",
+    "/progress 记录本轮刚完成的事项",
+    "把当前工作区进度整理并归档"
+  ]
+}
